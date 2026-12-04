@@ -1,231 +1,173 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=140&section=header&text=Nandita%20Nair&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%C3%97%20Software%20Engineering%20%C3%97%20Backend&descSize=16&descAlignY=60" width="100%" alt="Header" />
+<img src="./assets/room.svg" width="100%" alt="Pixel-art room: a desk with a monitor scrolling git commits, a shelf of language books, a plant, a trophy and a sleeping cat" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+intelligent+systems.;Turning+data+into+useful+decisions.;Designing+backend+systems+that+actually+work.;Learning%2C+building%2C+shipping." alt="Typing animation" />
+*The monitor scrolls my latest commits, the shelf holds a book for each language I write, and the trophy is from IBM's national hackathon.*
 
-<br/>
-
-<img src="./assests/dino-runner.svg" width="100%" alt="Dino jumping over bugs" />
+<img src="./assets/about.svg" width="100%" alt="About nandita-nair" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/nandita-nair-n/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-200%2B%20DSA-F7A41D?style=flat-square\&logo=leetcode\&logoColor=white)](https://leetcode.com/u/nandita1805/)
-[![GitHub](https://img.shields.io/badge/GitHub-nandita--dot-181717?style=flat-square\&logo=github\&logoColor=white)](https://github.com/nandita-dot)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-238636?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=141a22)](https://www.linkedin.com/in/nandita-nair-n/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-300%2B_SOLVED-238636?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=141a22)](https://leetcode.com/u/nandita1805/)
+[![GitHub](https://img.shields.io/badge/GitHub-NANDITA--DOT-238636?style=for-the-badge&logo=github&logoColor=white&labelColor=141a22)](https://github.com/nandita-dot)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 </div>
 
----
+I'm a CS undergraduate at **Acharya Institute of Technology** (CGPA **9.33/10**), building at the intersection of **AI/ML and backend engineering**. I like problems where the interesting part isn't just making something run: it's understanding **why it works, how it can fail, and how to make it useful**.
 
-## `> whoami`
+<img src="./assets/h-quests.svg" height="26" alt="Quests" />
 
-I'm a Computer Science undergraduate at **Acharya Institute of Technology**, interested in building systems at the intersection of **AI/ML and software engineering**.
-
-I like working on problems where the interesting part isn't just making something run — it's understanding **why it works, how it can fail, and how to make it useful**.
-
-Currently building across:
-
-* 🧠 **AI/ML** — NLP, sentiment analysis, topic modeling, computer vision, LLM applications
-* ⚙️ **Backend Engineering** — Java, Spring Boot, REST APIs, JPA/Hibernate
-* 🗄️ **Data** — MySQL, SQL, database design, transactions
-* 🐳 **Engineering & Infrastructure** — Docker, Linux, Git, cloud fundamentals
-* 🧩 **CS Fundamentals** — DSA, OOP, DBMS, Operating Systems, Computer Networks
-
----
-
-## `./selected-work`
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛣️ RoadSafe Bengaluru
+`🏆 IBM National Hackathon 2026 · Top 10`
 
-**IBM National Hackathon 2026 — Top 10 Team**
+Road-safety decision-support platform that turns public crash data into actionable decisions for Bengaluru's **53 traffic-police stations**.
 
-A road-safety decision-support platform that turns public crash data into actionable decisions for Bengaluru's **53 traffic-police stations**.
+- Station-level risk scoring
+- 2026–28 road-death forecasting
+- Explainable ML + intervention recommendations
+- Agent-based simulation: *do nothing* vs *intervene*
+- Runs fully in-browser, no backend
 
-**Built with:** Python · XGBoost · scikit-learn · JavaScript · OpenStreetMap · Leaflet
+`Python` `XGBoost` `scikit-learn` `JavaScript` `Leaflet`
 
-**What makes it interesting:**
+**[▶ View project](https://github.com/IAteNoodles/IBM2K26)**
 
-* Risk scoring for every traffic-police station
-* 2026–28 road-death forecasting
-* Explainable ML predictions
-* Evidence-backed intervention recommendations
-* Agent-based traffic simulation
-* "Do nothing" vs intervention scenario comparison
-* Browser-based deployment with no backend requirement
+</td>
+<td width="50%" valign="top">
 
-🔗 **[Explore the project →](https://github.com/IAteNoodles/IBM2K26)**
+### 🧠 Customer Feedback Intelligence
+`NLP · Topic Modeling · Dashboard`
 
----
+Goes beyond sentiment analysis to find **what customers discuss, how topics drift, and which issues need attention first**.
 
-### 🧠 Customer Feedback Intelligence System
+- Temporal topic modeling + drift detection
+- SKU-level intelligence
+- Severity scoring & prioritization
+- Corrective recommendations
+- Interactive Streamlit dashboard
 
-An NLP pipeline that moves beyond simple sentiment analysis to understand **what customers are discussing, how those topics change, and which issues deserve attention**.
+`Python` `BERTopic` `VADER` `Streamlit` `Plotly`
 
-**Built with:** Python · BERTopic · VADER · scikit-learn · Pandas · Streamlit · Plotly
+**[▶ View project](https://github.com/nandita-dot/customer-feedback-intelligence-with-sku)**
 
-**Pipeline:**
-
-`Reviews → Preprocessing → Sentiment + Topics → Temporal Analysis → Drift Detection → Severity → Recommendations`
-
-Features include:
-
-* Temporal topic modeling
-* Sentiment analysis
-* Topic drift detection
-* SKU-level intelligence
-* Issue severity scoring
-* Issue prioritization
-* Corrective recommendations
-* Explainable business insights
-* Interactive Streamlit dashboard
-
-🔗 **[Explore the project →](https://github.com/nandita-dot/customer-feedback-intelligence-with-sku)**
-
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎬 MovieVerse
+`Backend · Database Correctness`
 
-A production-oriented movie ticket booking backend focused on **database correctness and transactional booking**, not just CRUD.
+Movie-ticket booking backend focused on **transactional correctness, not just CRUD**.
 
-**Built with:** Java · Spring Boot · Spring Data JPA · Hibernate · MySQL · Docker
+- Controller → Service → Repository layers
+- Transaction-based seat booking
+- DB constraint blocks duplicate reservations
+- Dockerized Spring Boot + MySQL
 
-Highlights:
+`Java` `Spring Boot` `JPA/Hibernate` `MySQL` `Docker`
 
-* Layered Controller → Service → Repository architecture
-* Relational database design
-* Transaction-based seat booking
-* Database constraint preventing duplicate seat reservations
-* REST APIs
-* Dockerized Spring Boot + MySQL deployment
+**[▶ View project](https://github.com/nandita-dot/MovieVerse-)**
 
-🔗 **[Explore the project →](https://github.com/nandita-dot/MovieVerse-)**
+</td>
+<td width="50%" valign="top">
 
----
+### 📚 VAAYANA (വായന)
+`AI for Education · Offline-first`
 
-### 📚 VAAYANA (വായന) — AI-Powered Interactive Learning Platform
+Interactive smartboard learning for **Class 4 students at a Kerala government school**, built from textbook chapters.
 
-An offline-first educational platform designed specifically for a Kerala government school, transforming textbook chapters into engaging, interactive smartboard learning experiences for Class 4 students.
+- AI-assisted chapter analysis, teacher approves everything
+- Simulations, quizzes, animated activities
+- Malayalam-first, English supported
+- Works offline with local lesson storage
 
-**Built with:** React · TypeScript · Tailwind CSS · Python · FastAPI · Gemini API · SQLite · IndexedDB
+`React` `TypeScript` `FastAPI` `Gemini API` `SQLite`
 
-**Features include:**
+**[▶ View project](https://github.com/nandita-dot/vaayana)**
 
-* AI-assisted textbook chapter analysis
-* Interactive, curriculum-aligned learning experiences
-* Teacher-controlled lesson generation, editing and approval
-* Custom educational simulations and manipulatives
-* Gamified quizzes and animated learning activities
-* Malayalam-first learning with English language support
-* Offline-first architecture with local lesson storage
-* Reusable educational content and lesson caching
-* Responsive smartboard-friendly interface
+</td>
+</tr>
+</table>
 
-🔗 **[Explore the project →](https://github.com/nandita-dot/vaayana)**
+<div align="center">
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
+<img src="./assets/skill-tree.svg" width="100%" alt="Skill levels: AI/ML 15/18, Backend 16/18, DSA 15/18, Cloud/DevOps 11/18, System Design 9/18" />
 
-## `./tech-stack`
+<img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<img src="./assets/h-inventory.svg" height="26" alt="Inventory" />
 
 <div align="center">
 
-### Languages
+**Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### AI / ML
+**AI / ML**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikit-learn\&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-6E56CF?style=flat-square)
-![BERTopic](https://img.shields.io/badge/BERTopic-111827?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![BERTopic](https://img.shields.io/badge/BERTopic-111827?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-6E56CF?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
-### Backend
+**Backend**
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square\&logo=hibernate\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
-### Data & Infrastructure
+**Data & Infra**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
----
+<img src="./assets/h-achievements.svg" height="26" alt="Achievements" />
 
-## `./achievements`
+| | Achievement |
+|:-:|:--|
+| 🏆 | **Top 10 Team**, IBM National Hackathon 2026 |
+| 🥈 | **1st Runner-Up**, IDEATHON 2024 (RoBob) |
+| ⚡ | **Shortlisted**, Smart India Hackathon 2025 |
+| 📊 | **CoCubes 615**, 6th rank in college |
+| 🧩 | **300+ DSA problems** solved |
+| 🎓 | **CGPA 9.33 / 10**, BE Computer Science & Engineering |
 
-🏆 **Top 10 Team — IBM National Hackathon 2026**
-
-🥈 **1st Runner-Up — IDEATHON 2024** for RoBob
-
-⚡ **Shortlisted — Smart India Hackathon 2025**
-
-📊 **CoCubes 615 — 6th rank in college**
-
-🧩 **300+ DSA problems solved**
-
-🎓 **BE Computer Science & Engineering — CGPA 9.33/10**
-
----
-
-## `./currently-learning`
-
-```text
-AI / ML             ███████████████░░░  exploring deeper
-Backend Engineering ████████████████░░  building
-DSA                 ███████████████░░░  solving
-Cloud / DevOps      ███████████░░░░░░░  learning
-System Design       █████████░░░░░░░░░  building foundations
-```
-
----
-
-## `./github-stats`
+<img src="./assets/h-stats.svg" height="26" alt="Stats" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nandita-dot&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=nandita-dot&show_icons=true&bg_color=141a22&border_color=232b36&title_color=4ade80&text_color=f0f6fc&icon_color=4ade80&ring_color=4ade80&border_radius=12" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandita-dot&layout=compact&bg_color=141a22&border_color=232b36&title_color=4ade80&text_color=f0f6fc&border_radius=12" height="165" alt="Top languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandita-dot&layout=compact&hide_border=true&theme=transparent" height="165"/>
+<img src="https://streak-stats.demolab.com?user=nandita-dot&background=141a22&stroke=232b36&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&currStreakNum=f0f6fc&sideNums=f0f6fc&sideLabels=7d8896&dates=7d8896&border_radius=12" alt="Streak" />
 
-<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nandita-dot&bg_color=141a22&color=4ade80&line=4ade80&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
 
-<img src="https://streak-stats.demolab.com?user=nandita-dot&hide_border=true&theme=transparent" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-</div>
+<img src="./assets/h-contact.svg" height="26" alt="Contact" />
 
----
-
-## `./contributions`
-
-<div align="center">
-
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=nandita-dot\&bg_color=00000000\&color=8B5CF6\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-### `build → break → understand → rebuild`
-
-If you're working on something interesting in **AI/ML, backend engineering, or systems**, I'd love to connect.
-
-<br/>
+Working on something interesting in **AI/ML, backend engineering, or systems**? Let's talk.
 
 **[LinkedIn](https://www.linkedin.com/in/nandita-nair-n/) · [LeetCode](https://leetcode.com/u/nandita1805/) · [GitHub](https://github.com/nandita-dot)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
