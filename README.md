@@ -8,9 +8,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/nandita-nair-n/"><img src="./assets/badge-linkedin.svg" height="36" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/nandita1805/"><img src="./assets/badge-leetcode.svg" height="36" alt="LeetCode" /></a>
-<a href="https://github.com/nandita-dot"><img src="./assets/badge-github.svg" height="36" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/nandita-nair-n/"><img src="./assests/badge-linkedin.svg" height="36" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/nandita1805/"><img src="./assests/badge-leetcode.svg" height="36" alt="LeetCode" /></a>
+<a href="https://github.com/nandita-dot"><img src="./assests/badge-github.svg" height="36" alt="GitHub" /></a>
 
 <img src="./assests/divider.svg" width="100%" alt="" />
 
